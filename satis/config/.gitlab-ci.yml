@@ -1,0 +1,12 @@
+stages:
+  - update
+
+build-satis:
+  stage: update
+  tags:
+    - satis-update
+  script:
+    - python3 generate_config.py
+
+    - docker exec -e COMPOSER_AUTH="$(cat auth.json)" gitlab-satis php /satis/bin/satis build /satis/config/satis.json /satis/output
+

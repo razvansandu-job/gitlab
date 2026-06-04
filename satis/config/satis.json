@@ -1,0 +1,34 @@
+{
+    "name": "bcame/satis",
+    "homepage": "https://satis.bcame.it",
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "http://gitlab-core/bcame-satis-repo/modulo-carrello.git"
+        },
+        {
+            "type": "vcs",
+            "url": "http://gitlab-core/bcame-satis-repo/modulo-wallet.git"
+        },
+        {
+            "type": "vcs",
+            "url": "http://gitlab-core/bcame-satis-repo/modulo-api.git"
+        },
+        {
+            "type": "vcs",
+            "url": "http://gitlab-core/bcame-satis-repo/modulo-auth.git"
+        }
+    ],
+    "require-all": true,
+    "config": {
+        "secure-http": false,
+        "gitlab-domains": [
+            "gitlab.bcame.it"
+        ]
+    },
+    "archive": {
+        "directory": "dist",
+        "format": "tar",
+        "skip-dev": true
+    }
+}
