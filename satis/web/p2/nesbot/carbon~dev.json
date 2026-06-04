@@ -1,0 +1,598 @@
+{
+    "packages": {
+        "nesbot/carbon": [
+            {
+                "name": "nesbot/carbon",
+                "version": "2.x-dev",
+                "version_normalized": "2.9999999.9999999.9999999-dev",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/briannesbitt/Carbon.git",
+                    "reference": "52474f548a433965fe30ff91bc2c641cdda75885"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/briannesbitt/Carbon/zipball/52474f548a433965fe30ff91bc2c641cdda75885",
+                    "reference": "52474f548a433965fe30ff91bc2c641cdda75885",
+                    "shasum": ""
+                },
+                "require": {
+                    "carbonphp/carbon-doctrine-types": "*",
+                    "ext-json": "*",
+                    "php": "^7.1.8 || ^8.0",
+                    "psr/clock": "^1.0",
+                    "symfony/polyfill-mbstring": "^1.0",
+                    "symfony/polyfill-php80": "^1.16",
+                    "symfony/translation": "^3.4 || ^4.0 || ^5.0 || ^6.0"
+                },
+                "provide": {
+                    "psr/clock-implementation": "1.0"
+                },
+                "require-dev": {
+                    "doctrine/dbal": "^2.0 || ^3.1.4 || ^4.0",
+                    "doctrine/orm": "^2.7 || ^3.0",
+                    "friendsofphp/php-cs-fixer": "^3.0",
+                    "kylekatarnls/multi-tester": "^2.0",
+                    "ondrejmirtes/better-reflection": "<6",
+                    "phpmd/phpmd": "^2.9",
+                    "phpstan/extension-installer": "^1.0",
+                    "phpstan/phpstan": "^0.12.99 || ^1.7.14",
+                    "phpunit/php-file-iterator": "^2.0.5 || ^3.0.6",
+                    "phpunit/phpunit": "^7.5.20 || ^8.5.26 || ^9.5.20",
+                    "squizlabs/php_codesniffer": "^3.4"
+                },
+                "time": "2025-04-07T07:51:39+00:00",
+                "bin": [
+                    "bin/carbon"
+                ],
+                "type": "library",
+                "extra": {
+                    "branch-alias": {
+                        "dev-master": "3.x-dev",
+                        "dev-2.x": "2.x-dev"
+                    },
+                    "laravel": {
+                        "providers": [
+                            "Carbon\\Laravel\\ServiceProvider"
+                        ]
+                    },
+                    "phpstan": {
+                        "includes": [
+                            "extension.neon"
+                        ]
+                    }
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Carbon\\": "src/Carbon/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Tests\\": "tests/"
+                    },
+                    "files": [
+                        "tests/Laravel/ServiceProvider.php"
+                    ]
+                },
+                "scripts": {
+                    "phpcs": [
+                        "php-cs-fixer fix -v --diff --dry-run"
+                    ],
+                    "phpdoc": [
+                        "php phpdoc.php"
+                    ],
+                    "phpmd": [
+                        "phpmd src text /phpmd.xml"
+                    ],
+                    "phpmd-test": [
+                        "phpmd tests text /tests/phpmd-test.xml"
+                    ],
+                    "phpstan": [
+                        "phpstan analyse --configuration phpstan.neon"
+                    ],
+                    "phpunit": [
+                        "phpunit --verbose"
+                    ],
+                    "style-check": [
+                        "@phpcs",
+                        "@phpstan",
+                        "@phpmd"
+                    ],
+                    "test": [
+                        "@phpunit",
+                        "@style-check"
+                    ],
+                    "sponsors": [
+                        "php sponsors.php"
+                    ]
+                },
+                "license": [
+                    "MIT"
+                ],
+                "authors": [
+                    {
+                        "name": "Brian Nesbitt",
+                        "email": "brian@nesbot.com",
+                        "homepage": "https://markido.com"
+                    },
+                    {
+                        "name": "kylekatarnls",
+                        "homepage": "https://github.com/kylekatarnls"
+                    }
+                ],
+                "description": "An API extension for DateTime that supports 281 different languages.",
+                "homepage": "https://carbon.nesbot.com",
+                "keywords": [
+                    "DateTime",
+                    "date",
+                    "time"
+                ],
+                "support": {
+                    "issues": "https://github.com/briannesbitt/Carbon/issues",
+                    "source": "https://github.com/briannesbitt/Carbon",
+                    "docs": "https://carbon.nesbot.com/docs"
+                },
+                "funding": [
+                    {
+                        "url": "https://github.com/sponsors/kylekatarnls",
+                        "type": "github"
+                    },
+                    {
+                        "url": "https://tidelift.com/subscription/pkg/packagist-nesbot-carbon?utm_source=packagist-nesbot-carbon&utm_medium=referral&utm_campaign=readme",
+                        "type": "tidelift"
+                    },
+                    {
+                        "url": "https://opencollective.com/Carbon#sponsor",
+                        "type": "opencollective"
+                    }
+                ]
+            },
+            {
+                "name": "nesbot/carbon",
+                "version": "3.x-dev",
+                "version_normalized": "3.9999999.9999999.9999999-dev",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/briannesbitt/Carbon.git",
+                    "reference": "90f6763e98c05b5fa8fefdec6ba234f2eb76b20d"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/briannesbitt/Carbon/zipball/90f6763e98c05b5fa8fefdec6ba234f2eb76b20d",
+                    "reference": "90f6763e98c05b5fa8fefdec6ba234f2eb76b20d",
+                    "shasum": ""
+                },
+                "require": {
+                    "carbonphp/carbon-doctrine-types": "<100.0",
+                    "ext-json": "*",
+                    "php": "^8.1",
+                    "psr/clock": "^1.0",
+                    "symfony/clock": "^6.3.12 || ^7.0 || ^8.0",
+                    "symfony/polyfill-mbstring": "^1.0",
+                    "symfony/translation": "^4.4.18 || ^5.2.1 || ^6.0 || ^7.0 || ^8.0"
+                },
+                "provide": {
+                    "psr/clock-implementation": "1.0"
+                },
+                "require-dev": {
+                    "doctrine/dbal": "^3.6.3 || ^4.0",
+                    "doctrine/orm": "^2.15.2 || ^3.0",
+                    "friendsofphp/php-cs-fixer": "^v3.87.1",
+                    "kylekatarnls/multi-tester": "^2.5.3",
+                    "phpmd/phpmd": "^2.15.0",
+                    "phpstan/extension-installer": "^1.4.3",
+                    "phpstan/phpstan": "^2.1.22",
+                    "phpunit/phpunit": "^10.5.53",
+                    "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                },
+                "time": "2026-04-26T20:41:39+00:00",
+                "bin": [
+                    "bin/carbon"
+                ],
+                "type": "library",
+                "extra": {
+                    "branch-alias": {
+                        "dev-master": "3.x-dev",
+                        "dev-2.x": "2.x-dev"
+                    },
+                    "laravel": {
+                        "providers": [
+                            "Carbon\\Laravel\\ServiceProvider"
+                        ]
+                    },
+                    "phpstan": {
+                        "includes": [
+                            "extension.neon"
+                        ]
+                    }
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Carbon\\": "src/Carbon/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Tests\\": "tests/"
+                    },
+                    "files": [
+                        "tests/Laravel/ServiceProvider.php"
+                    ]
+                },
+                "scripts": {
+                    "phpcs": [
+                        "php-cs-fixer fix -v --diff --dry-run"
+                    ],
+                    "phpdoc": [
+                        "php phpdoc.php"
+                    ],
+                    "phpmd": [
+                        "phpmd src text /phpmd.xml"
+                    ],
+                    "phpmd-test": [
+                        "phpmd tests text /tests/phpmd-test.xml"
+                    ],
+                    "phpstan": [
+                        "phpstan analyse --configuration phpstan.neon"
+                    ],
+                    "phpunit": [
+                        "phpunit --verbose"
+                    ],
+                    "style-check": [
+                        "@phpcs",
+                        "@phpstan",
+                        "@phpmd"
+                    ],
+                    "test": [
+                        "@phpunit",
+                        "@style-check"
+                    ],
+                    "sponsors": [
+                        "php sponsors.php"
+                    ]
+                },
+                "license": [
+                    "MIT"
+                ],
+                "authors": [
+                    {
+                        "name": "Brian Nesbitt",
+                        "email": "brian@nesbot.com",
+                        "homepage": "https://markido.com"
+                    },
+                    {
+                        "name": "kylekatarnls",
+                        "homepage": "https://github.com/kylekatarnls"
+                    }
+                ],
+                "description": "An API extension for DateTime that supports 281 different languages.",
+                "homepage": "https://carbonphp.github.io/carbon/",
+                "keywords": [
+                    "DateTime",
+                    "date",
+                    "time"
+                ],
+                "support": {
+                    "issues": "https://github.com/CarbonPHP/carbon/issues",
+                    "source": "https://github.com/CarbonPHP/carbon",
+                    "docs": "https://carbonphp.github.io/carbon/guide/getting-started/introduction.html"
+                },
+                "funding": [
+                    {
+                        "url": "https://github.com/sponsors/kylekatarnls",
+                        "type": "github"
+                    },
+                    {
+                        "url": "https://tidelift.com/subscription/pkg/packagist-nesbot-carbon?utm_source=packagist-nesbot-carbon&utm_medium=referral&utm_campaign=readme",
+                        "type": "tidelift"
+                    },
+                    {
+                        "url": "https://opencollective.com/Carbon#sponsor",
+                        "type": "opencollective"
+                    }
+                ]
+            },
+            {
+                "name": "nesbot/carbon",
+                "version": "dev-doc-footer",
+                "version_normalized": "dev-doc-footer",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/briannesbitt/Carbon.git",
+                    "reference": "c336a324f73daad3c45e1375a16511f18ecd0743"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/briannesbitt/Carbon/zipball/c336a324f73daad3c45e1375a16511f18ecd0743",
+                    "reference": "c336a324f73daad3c45e1375a16511f18ecd0743",
+                    "shasum": ""
+                },
+                "require": {
+                    "cmixin/business-time": "dev-master",
+                    "cmixin/season": "dev-main",
+                    "eftec/bladeone": "^4.19",
+                    "ext-curl": "*",
+                    "ext-json": "*",
+                    "kylekatarnls/carbonite": "dev-master",
+                    "nesbot/carbon": "dev-master as 3.11.0",
+                    "nikic/php-parser": "^5.7",
+                    "php": "^8.4",
+                    "phpdocumentor/reflection-docblock": "^5.6",
+                    "symfony/console": "^8.0"
+                },
+                "time": "2026-01-17T17:14:53+00:00",
+                "type": "library",
+                "scripts": {
+                    "check": [
+                        "@php tools/check.php"
+                    ],
+                    "history": [
+                        "@php tools/api-history.php"
+                    ],
+                    "releases": [
+                        "@php tools/cache-releases.php"
+                    ],
+                    "backers": [
+                        "@php tools/generate-backers.php"
+                    ],
+                    "changelog": [
+                        "@php tools/generate-changelog.php"
+                    ],
+                    "translations": [
+                        "@php tools/generate-translations.php"
+                    ],
+                    "build": [
+                        "@realeases",
+                        "@changelog",
+                        "@php tools/release.php",
+                        "@history",
+                        "@translations",
+                        "@backers"
+                    ]
+                },
+                "support": {
+                    "source": "https://github.com/briannesbitt/Carbon/tree/doc-footer",
+                    "issues": "https://github.com/briannesbitt/Carbon/issues"
+                },
+                "funding": [
+                    {
+                        "type": "github",
+                        "url": "https://github.com/kylekatarnls"
+                    },
+                    {
+                        "type": "open_collective",
+                        "url": "https://opencollective.com/Carbon"
+                    },
+                    {
+                        "type": "tidelift",
+                        "url": "https://tidelift.com/funding/github/packagist/nesbot/carbon"
+                    }
+                ]
+            },
+            {
+                "name": "nesbot/carbon",
+                "version": "dev-job/update-documentation",
+                "version_normalized": "dev-job/update-documentation",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/briannesbitt/Carbon.git",
+                    "reference": "4a8da4fcb1b536872523725ffbdd89e20d749f3d"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/briannesbitt/Carbon/zipball/4a8da4fcb1b536872523725ffbdd89e20d749f3d",
+                    "reference": "4a8da4fcb1b536872523725ffbdd89e20d749f3d",
+                    "shasum": ""
+                },
+                "require": {
+                    "cmixin/business-time": "dev-master",
+                    "cmixin/season": "dev-main",
+                    "eftec/bladeone": "^4.19",
+                    "ext-curl": "*",
+                    "ext-json": "*",
+                    "kylekatarnls/carbonite": "dev-master",
+                    "nesbot/carbon": "dev-master as 3.11.4",
+                    "nikic/php-parser": "^5.7",
+                    "php": "^8.4",
+                    "phpdocumentor/reflection-docblock": "^5.6",
+                    "symfony/console": "^8.0"
+                },
+                "time": "2026-04-15T06:07:59+00:00",
+                "type": "library",
+                "scripts": {
+                    "check": [
+                        "@php tools/check.php"
+                    ],
+                    "history": [
+                        "@php tools/api-history.php"
+                    ],
+                    "releases": [
+                        "@php tools/cache-releases.php"
+                    ],
+                    "backers": [
+                        "@php tools/generate-backers.php"
+                    ],
+                    "changelog": [
+                        "@php tools/generate-changelog.php"
+                    ],
+                    "translations": [
+                        "@php tools/generate-translations.php"
+                    ],
+                    "build": [
+                        "@realeases",
+                        "@changelog",
+                        "@php tools/release.php",
+                        "@history",
+                        "@translations",
+                        "@backers"
+                    ]
+                },
+                "support": {
+                    "source": "https://github.com/briannesbitt/Carbon/tree/job/update-documentation",
+                    "issues": "https://github.com/briannesbitt/Carbon/issues"
+                },
+                "funding": [
+                    {
+                        "type": "github",
+                        "url": "https://github.com/kylekatarnls"
+                    },
+                    {
+                        "type": "open_collective",
+                        "url": "https://opencollective.com/Carbon"
+                    },
+                    {
+                        "type": "tidelift",
+                        "url": "https://tidelift.com/funding/github/packagist/nesbot/carbon"
+                    }
+                ]
+            },
+            {
+                "name": "nesbot/carbon",
+                "version": "dev-master",
+                "version_normalized": "dev-master",
+                "source": {
+                    "type": "git",
+                    "url": "https://github.com/briannesbitt/Carbon.git",
+                    "reference": "90f6763e98c05b5fa8fefdec6ba234f2eb76b20d"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/briannesbitt/Carbon/zipball/90f6763e98c05b5fa8fefdec6ba234f2eb76b20d",
+                    "reference": "90f6763e98c05b5fa8fefdec6ba234f2eb76b20d",
+                    "shasum": ""
+                },
+                "require": {
+                    "carbonphp/carbon-doctrine-types": "<100.0",
+                    "ext-json": "*",
+                    "php": "^8.1",
+                    "psr/clock": "^1.0",
+                    "symfony/clock": "^6.3.12 || ^7.0 || ^8.0",
+                    "symfony/polyfill-mbstring": "^1.0",
+                    "symfony/translation": "^4.4.18 || ^5.2.1 || ^6.0 || ^7.0 || ^8.0"
+                },
+                "provide": {
+                    "psr/clock-implementation": "1.0"
+                },
+                "require-dev": {
+                    "doctrine/dbal": "^3.6.3 || ^4.0",
+                    "doctrine/orm": "^2.15.2 || ^3.0",
+                    "friendsofphp/php-cs-fixer": "^v3.87.1",
+                    "kylekatarnls/multi-tester": "^2.5.3",
+                    "phpmd/phpmd": "^2.15.0",
+                    "phpstan/extension-installer": "^1.4.3",
+                    "phpstan/phpstan": "^2.1.22",
+                    "phpunit/phpunit": "^10.5.53",
+                    "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                },
+                "time": "2026-04-26T20:41:39+00:00",
+                "default-branch": true,
+                "bin": [
+                    "bin/carbon"
+                ],
+                "type": "library",
+                "extra": {
+                    "branch-alias": {
+                        "dev-master": "3.x-dev",
+                        "dev-2.x": "2.x-dev"
+                    },
+                    "laravel": {
+                        "providers": [
+                            "Carbon\\Laravel\\ServiceProvider"
+                        ]
+                    },
+                    "phpstan": {
+                        "includes": [
+                            "extension.neon"
+                        ]
+                    }
+                },
+                "autoload": {
+                    "psr-4": {
+                        "Carbon\\": "src/Carbon/"
+                    }
+                },
+                "autoload-dev": {
+                    "psr-4": {
+                        "Tests\\": "tests/"
+                    },
+                    "files": [
+                        "tests/Laravel/ServiceProvider.php"
+                    ]
+                },
+                "scripts": {
+                    "phpcs": [
+                        "php-cs-fixer fix -v --diff --dry-run"
+                    ],
+                    "phpdoc": [
+                        "php phpdoc.php"
+                    ],
+                    "phpmd": [
+                        "phpmd src text /phpmd.xml"
+                    ],
+                    "phpmd-test": [
+                        "phpmd tests text /tests/phpmd-test.xml"
+                    ],
+                    "phpstan": [
+                        "phpstan analyse --configuration phpstan.neon"
+                    ],
+                    "phpunit": [
+                        "phpunit --verbose"
+                    ],
+                    "style-check": [
+                        "@phpcs",
+                        "@phpstan",
+                        "@phpmd"
+                    ],
+                    "test": [
+                        "@phpunit",
+                        "@style-check"
+                    ],
+                    "sponsors": [
+                        "php sponsors.php"
+                    ]
+                },
+                "license": [
+                    "MIT"
+                ],
+                "authors": [
+                    {
+                        "name": "Brian Nesbitt",
+                        "email": "brian@nesbot.com",
+                        "homepage": "https://markido.com"
+                    },
+                    {
+                        "name": "kylekatarnls",
+                        "homepage": "https://github.com/kylekatarnls"
+                    }
+                ],
+                "description": "An API extension for DateTime that supports 281 different languages.",
+                "homepage": "https://carbonphp.github.io/carbon/",
+                "keywords": [
+                    "DateTime",
+                    "date",
+                    "time"
+                ],
+                "support": {
+                    "issues": "https://github.com/CarbonPHP/carbon/issues",
+                    "source": "https://github.com/CarbonPHP/carbon",
+                    "docs": "https://carbonphp.github.io/carbon/guide/getting-started/introduction.html"
+                },
+                "funding": [
+                    {
+                        "url": "https://github.com/sponsors/kylekatarnls",
+                        "type": "github"
+                    },
+                    {
+                        "url": "https://tidelift.com/subscription/pkg/packagist-nesbot-carbon?utm_source=packagist-nesbot-carbon&utm_medium=referral&utm_campaign=readme",
+                        "type": "tidelift"
+                    },
+                    {
+                        "url": "https://opencollective.com/Carbon#sponsor",
+                        "type": "opencollective"
+                    }
+                ]
+            }
+        ]
+    }
+}

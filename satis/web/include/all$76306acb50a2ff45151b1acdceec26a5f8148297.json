@@ -1,0 +1,140 @@
+{
+    "packages": {
+        "bcame-satis-repo/modulo-api": {
+            "dev-main": {
+                "name": "bcame-satis-repo/modulo-api",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
+                "source": {
+                    "type": "git",
+                    "url": "git@gitlab.bcame.it:bcame-satis-repo/modulo-api.git",
+                    "reference": "aad5e00692fd64b3478aee313cc718001ed20231"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "http://gitlab-core/api/v4/projects/bcame-satis-repo%2Fmodulo-api/repository/archive.zip?sha=aad5e00692fd64b3478aee313cc718001ed20231",
+                    "reference": "aad5e00692fd64b3478aee313cc718001ed20231",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0"
+                },
+                "time": "2026-04-29T11:09:33+02:00",
+                "default-branch": true,
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "MioGruppo\\Auth\\": "src/"
+                    }
+                },
+                "description": "Modulo per la gestione api",
+                "support": {
+                    "source": "https://gitlab.bcame.it/bcame-satis-repo/modulo-api/-/tree/main",
+                    "issues": "https://gitlab.bcame.it/bcame-satis-repo/modulo-api/-/issues"
+                }
+            }
+        },
+        "bcame-satis-repo/modulo-auth": {
+            "dev-main": {
+                "name": "bcame-satis-repo/modulo-auth",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
+                "source": {
+                    "type": "git",
+                    "url": "git@gitlab.bcame.it:bcame-satis-repo/modulo-auth.git",
+                    "reference": "a934066b87e7345641f31ac69b5b710caf48b9a5"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "http://gitlab-core/api/v4/projects/bcame-satis-repo%2Fmodulo-auth/repository/archive.zip?sha=a934066b87e7345641f31ac69b5b710caf48b9a5",
+                    "reference": "a934066b87e7345641f31ac69b5b710caf48b9a5",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0"
+                },
+                "time": "2026-04-29T10:20:27+02:00",
+                "default-branch": true,
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "MioGruppo\\Auth\\": "src/"
+                    }
+                },
+                "description": "Modulo per la gestione autenticazione",
+                "support": {
+                    "source": "https://gitlab.bcame.it/bcame-satis-repo/modulo-auth/-/tree/main",
+                    "issues": "https://gitlab.bcame.it/bcame-satis-repo/modulo-auth/-/issues"
+                }
+            }
+        },
+        "bcame-satis-repo/modulo-carrello": {
+            "dev-main": {
+                "name": "bcame-satis-repo/modulo-carrello",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
+                "source": {
+                    "type": "git",
+                    "url": "git@gitlab.bcame.it:bcame-satis-repo/modulo-carrello.git",
+                    "reference": "8f840db8f83a0d0ea3786fc3836e98642f9a5306"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "http://gitlab-core/api/v4/projects/bcame-satis-repo%2Fmodulo-carrello/repository/archive.zip?sha=8f840db8f83a0d0ea3786fc3836e98642f9a5306",
+                    "reference": "8f840db8f83a0d0ea3786fc3836e98642f9a5306",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0"
+                },
+                "time": "2026-05-04T10:01:15+02:00",
+                "default-branch": true,
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "MioGruppo\\Auth\\": "src/"
+                    }
+                },
+                "description": "Modulo per la gestione del carrello",
+                "support": {
+                    "source": "https://gitlab.bcame.it/bcame-satis-repo/modulo-carrello/-/tree/main",
+                    "issues": "https://gitlab.bcame.it/bcame-satis-repo/modulo-carrello/-/issues"
+                }
+            }
+        },
+        "bcame-satis-repo/modulo-wallet": {
+            "dev-main": {
+                "name": "bcame-satis-repo/modulo-wallet",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
+                "source": {
+                    "type": "git",
+                    "url": "git@gitlab.bcame.it:bcame-satis-repo/modulo-wallet.git",
+                    "reference": "24ea5fea13ac20ce7ca25dc0cc89d662ccdb1c0f"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "http://gitlab-core/api/v4/projects/bcame-satis-repo%2Fmodulo-wallet/repository/archive.zip?sha=24ea5fea13ac20ce7ca25dc0cc89d662ccdb1c0f",
+                    "reference": "24ea5fea13ac20ce7ca25dc0cc89d662ccdb1c0f",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0"
+                },
+                "time": "2026-04-29T12:02:25+02:00",
+                "default-branch": true,
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "MioGruppo\\Auth\\": "src/"
+                    }
+                },
+                "description": "Modulo per la gestione del wallet",
+                "support": {
+                    "source": "https://gitlab.bcame.it/bcame-satis-repo/modulo-wallet/-/tree/main",
+                    "issues": "https://gitlab.bcame.it/bcame-satis-repo/modulo-wallet/-/issues"
+                }
+            }
+        }
+    }
+}

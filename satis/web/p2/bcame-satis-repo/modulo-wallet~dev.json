@@ -1,0 +1,38 @@
+{
+    "packages": {
+        "bcame-satis-repo/modulo-wallet": [
+            {
+                "name": "bcame-satis-repo/modulo-wallet",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
+                "source": {
+                    "type": "git",
+                    "url": "git@gitlab.bcame.it:bcame-satis-repo/modulo-wallet.git",
+                    "reference": "24ea5fea13ac20ce7ca25dc0cc89d662ccdb1c0f"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "http://gitlab-core/api/v4/projects/bcame-satis-repo%2Fmodulo-wallet/repository/archive.zip?sha=24ea5fea13ac20ce7ca25dc0cc89d662ccdb1c0f",
+                    "reference": "24ea5fea13ac20ce7ca25dc0cc89d662ccdb1c0f",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0"
+                },
+                "time": "2026-04-29T12:02:25+02:00",
+                "default-branch": true,
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "MioGruppo\\Auth\\": "src/"
+                    }
+                },
+                "description": "Modulo per la gestione del wallet",
+                "support": {
+                    "source": "https://gitlab.bcame.it/bcame-satis-repo/modulo-wallet/-/tree/main",
+                    "issues": "https://gitlab.bcame.it/bcame-satis-repo/modulo-wallet/-/issues"
+                }
+            }
+        ]
+    }
+}

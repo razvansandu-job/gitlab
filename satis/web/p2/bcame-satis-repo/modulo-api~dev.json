@@ -1,0 +1,38 @@
+{
+    "packages": {
+        "bcame-satis-repo/modulo-api": [
+            {
+                "name": "bcame-satis-repo/modulo-api",
+                "version": "dev-main",
+                "version_normalized": "dev-main",
+                "source": {
+                    "type": "git",
+                    "url": "git@gitlab.bcame.it:bcame-satis-repo/modulo-api.git",
+                    "reference": "aad5e00692fd64b3478aee313cc718001ed20231"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "http://gitlab-core/api/v4/projects/bcame-satis-repo%2Fmodulo-api/repository/archive.zip?sha=aad5e00692fd64b3478aee313cc718001ed20231",
+                    "reference": "aad5e00692fd64b3478aee313cc718001ed20231",
+                    "shasum": ""
+                },
+                "require": {
+                    "php": ">=8.0"
+                },
+                "time": "2026-04-29T11:09:33+02:00",
+                "default-branch": true,
+                "type": "library",
+                "autoload": {
+                    "psr-4": {
+                        "MioGruppo\\Auth\\": "src/"
+                    }
+                },
+                "description": "Modulo per la gestione api",
+                "support": {
+                    "source": "https://gitlab.bcame.it/bcame-satis-repo/modulo-api/-/tree/main",
+                    "issues": "https://gitlab.bcame.it/bcame-satis-repo/modulo-api/-/issues"
+                }
+            }
+        ]
+    }
+}

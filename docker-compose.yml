@@ -1,0 +1,74 @@
+networks:
+  gitlab_net:
+    driver: bridge
+
+services:
+  nginx:
+    image: nginx:latest
+    container_name: gitlab-nginx
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - './nginx/conf.d:/etc/nginx/conf.d'
+      - './nginx/ssl:/etc/nginx/ssl'
+      - './satis/web:/usr/share/nginx/html/satis:ro'
+      - './nginx/html:/usr/share/nginx/html'
+    networks:
+      - gitlab_net
+    depends_on:
+      - gitlab
+
+  gitlab:
+    image: 'gitlab/gitlab-ce:18.10.3-ce.0'
+    container_name: gitlab-core
+    environment:
+      GITLAB_OMNIBUS_CONFIG: |
+        external_url 'https://gitlab.bcame.it'
+        nginx['listen_port'] = 80
+        nginx['listen_https'] = false
+        registry_external_url 'https://registry.bcame.it'
+        registry_nginx['listen_port'] = 5050
+        registry_nginx['listen_https'] = false
+    volumes:
+      - './config:/etc/gitlab'
+      - './logs:/var/log/gitlab'
+      - './data:/var/opt/gitlab'
+    shm_size: '1gb'
+    networks:
+      - gitlab_net
+
+  gitlab-runner:
+    image: gitlab/gitlab-runner:latest
+    container_name: gitlab-runner
+    volumes:
+      - './runner:/etc/gitlab-runner'
+      - '/var/run/docker.sock:/var/run/docker.sock'
+    networks:
+      - gitlab_net
+    extra_hosts:
+      - "gitlab.bcame.it:172.20.0.4"
+      - "registry.bcame.it:172.20.0.4"
+
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: gitlab-tunnel
+    command: tunnel run
+    environment:
+      - TUNNEL_TOKEN=eyJhIjoiMzEwNWRkMjk4ODRjNmMzYzJkMjUyNWYyNjliZWFhYjYiLCJ0IjoiZmVhZGMxMzEtYTZjMC00YWEyLTg0MzYtYjA0NDU4MTcwY2ZjIiwicyI6Ik9XSXdZams0T1dJdFpqRTNOaTAwTmpjMkxUazJOMll0WkdNMllqRmhNVFpsWW1WaCJ9
+    networks:
+      - gitlab_net
+    depends_on:
+      - nginx
+
+  satis:
+    image: composer/satis
+    container_name: gitlab-satis
+    environment:
+      - GITLAB_TOKEN=glpat-PWEkuaRy50OGUcW6Em1Gem86MQp1OjEH.01.0w18ytzac
+    entrypoint: ["tail", "-f", "/dev/null"]
+    volumes:
+      - './satis/config:/satis/config'
+      - './satis/web:/satis/output'
+    networks:
+      - gitlab_net

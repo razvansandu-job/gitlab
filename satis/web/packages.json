@@ -1,0 +1,15 @@
+{
+    "packages": [],
+    "includes": {
+        "include/all$76306acb50a2ff45151b1acdceec26a5f8148297.json": {
+            "sha1": "76306acb50a2ff45151b1acdceec26a5f8148297"
+        }
+    },
+    "metadata-url": "/p2/%package%.json",
+    "available-packages": [
+        "bcame-satis-repo/modulo-api",
+        "bcame-satis-repo/modulo-auth",
+        "bcame-satis-repo/modulo-carrello",
+        "bcame-satis-repo/modulo-wallet"
+    ]
+}
